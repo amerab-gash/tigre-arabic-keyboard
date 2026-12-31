@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tigre Arabic Keyboard</string>
+    <string name="ime_name">حروف التقري · Tigre Keyboard</string>
+    <string name="subtype_arabic_label">Tigre (Arabic · التقري)</string>
+    <string name="subtype_fidel_label">Tigre (Fidel · ትግረ)</string>
+</resources>
