@@ -7,9 +7,4 @@
         android:label="@string/subtype_arabic_label"
         android:imeSubtypeLocale="ar"
         android:imeSubtypeMode="keyboard" />
-
-    <subtype
-        android:label="@string/subtype_fidel_label"
-        android:imeSubtypeLocale="tig"
-        android:imeSubtypeMode="keyboard" />
 </input-method>
